@@ -20,11 +20,11 @@ public class DeckSorter {
         }
 
         List<Card> sortedDeck = new ArrayList<>(deck);
-        int n = sortedDeck.size();
+        int n = sortedDeck.size() - 1;
 
         for (int i = 0; i < n; i++) {
             boolean swapped = false;
-            for (int j = 0; j < n - 1 - i; j++) {
+            for (int j = 0; j < n; j++) {
                 if (sortedDeck.get(j).getUniqueValue() > sortedDeck.get(j + 1).getUniqueValue()) {
                     Card swap = sortedDeck.get(j);
                     sortedDeck.set(j, sortedDeck.get(j + 1));
